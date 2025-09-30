@@ -10,6 +10,7 @@ namespace _3ISIP223_Zadania
     {
         static void Main(string[] args)
         {
+            int age = 0;
         }
     }
 }
